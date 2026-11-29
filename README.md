@@ -1,12 +1,6 @@
-11 years of production .NET, most of them on distributed systems, in corporate banking and on a rewards platform doing 100k+ transactions a day. That is why a green test alone has never been enough for me.
+I build production software with coding agents. With the business I decide what the application should do, then I write the requirements, run the acceptance scenarios and ship the result.
 
-Client work, April to November 2026, counted:
-
-- Where the tracker could be read: 125 tickets finished, 6 reopened, none for a bug. That count misses bugs filed later as new tickets; I know of at least one.
-- In the 141 pull requests whose history could be read: 129 changed product code, and 123 of those (95%) came with a test or an acceptance scenario. Checks stopped 36 of the 141 before merge, in ten of them an end-to-end scenario.
-- Four codebases now hold 1,401 end-to-end scenarios. My pull requests added or changed 1,178 of them.
-
-The method, and what these numbers do not show, are on [chrisdudek.com](https://chrisdudek.com).
+Behind it are 11 years of production .NET, most of them on distributed systems, in corporate banking and on a rewards platform doing 100k+ transactions a day. That is why a green test alone has never been enough for me.
 
 I built the tools below and work with them. All are open source under MIT.
 
