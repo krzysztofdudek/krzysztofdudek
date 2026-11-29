@@ -2,10 +2,9 @@
 
 Client work, April to November 2026, counted:
 
-- 265 pull requests merged, 24 releases, 13 codebases.
 - Where the tracker could be read: 125 tickets finished, 6 reopened, none for a bug. That count misses bugs filed later as new tickets; I know of at least one.
 - In the 141 pull requests whose history could be read: 129 changed product code, and 123 of those (95%) came with a test or an acceptance scenario. Checks stopped 36 of the 141 before merge, in ten of them an end-to-end scenario.
-- Four of those codebases now hold 1,401 end-to-end scenarios. My pull requests added or changed 1,178 of them.
+- Four codebases now hold 1,401 end-to-end scenarios. My pull requests added or changed 1,178 of them.
 
 The method, and what these numbers do not show, are on [chrisdudek.com](https://chrisdudek.com).
 
