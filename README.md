@@ -1,7 +1,13 @@
-I build production software with coding agents. With the business I decide what the application should do, then I write the requirements, run the acceptance scenarios and ship the result.
+I take over software projects that are stuck and ship them.
 
-Behind it are 11 years of production .NET, most of them on distributed systems, in corporate banking and on a rewards platform doing 100k+ transactions a day. That is why a green test alone has never been enough for me.
+At EcoVadis a modernization program had stalled. One dependency in the data access layer kept the services from moving to Kubernetes. I removed it without a rewrite of the business logic, and the program could go on. At Frontiers the requirements had been deadlocked for three months. I got business and engineering to decide together.
 
-The tools I built along the way are open source under MIT: [Lawcheck](https://github.com/krzysztofdudek/Lawcheck), [Jarl](https://github.com/krzysztofdudek/JarlSkill), [Ratatoskr](https://github.com/krzysztofdudek/RatatoskrSkill), [ResearcherSkill](https://github.com/krzysztofdudek/ResearcherSkill).
+I start with what has to work at the end and write it down as scenarios you can run. Then I build it inside your team, with coding agents.
 
-I take senior and lead roles on contract, remote from Kraków (CET), with a month's notice. [chrisdudek.com](https://chrisdudek.com) · [LinkedIn](https://www.linkedin.com/in/krzysztofdudek) · [X @chrisdudekdev](https://x.com/chrisdudekdev)
+I take lead and senior roles on contract, remote from Kraków (CET), with a month's notice. [chrisdudek.com](https://chrisdudek.com) · [LinkedIn](https://www.linkedin.com/in/krzysztofdudek) · [X @chrisdudekdev](https://x.com/chrisdudekdev)
+
+## Toolbox
+
+What I built for my own work with agents.
+
+**[Lawcheck](https://lawcheck.dev)** is an open-source command-line tool that checks the code of your AI agent against your rules, in a git hook and in CI. The source is [on GitHub](https://github.com/krzysztofdudek/Lawcheck).
