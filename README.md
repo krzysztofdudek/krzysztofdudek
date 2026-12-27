@@ -10,4 +10,4 @@ I take lead and senior roles on contract, remote from Kraków (CET), with a mont
 
 What I built for my own work with agents.
 
-**[Lawcheck](https://lawcheck.dev)** is an open-source command-line tool that checks the code of your AI agent against your rules, in a git hook and in CI. The source is [on GitHub](https://github.com/krzysztofdudek/Lawcheck).
+**[Lawcheck](https://chrisdudek.com/toolbox/lawcheck)** is an open-source command-line tool that checks the code of your AI agent against your rules, in a git hook and in CI. The source is [on GitHub](https://github.com/krzysztofdudek/Lawcheck).
